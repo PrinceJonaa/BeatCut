@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+package artcut;
+
+// WF-002 contract: Capture → CutDecision
+// Version: 1.0
+
+message Clip {
+  string clip_id = 1;
+  string project_id = 2;
+  string local_url = 3;
+  double duration = 4;
+  bool is_imported = 5;
+  int64 created_at = 6; // Unix timestamp
+  MotionData motion_data = 7;
+}
+
+message MotionData {
+  repeated MotionSample samples = 1;
+}
+
+message MotionSample {
+  float timestamp = 1;
+  float energy = 2;       // Aggregate motion energy score
+  repeated float pose = 3; // Body pose keypoints (flattened)
+}

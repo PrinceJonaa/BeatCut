@@ -60,3 +60,18 @@ fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
+
+# ARTCUT project-specific
+.env.local
+audit/.audit-lock
+*.mlpackage
+*.mlmodelc
+
+# Rust
+target/
+Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+*.xcworkspace/xcuserdata/

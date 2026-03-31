@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+package artcut;
+
+// WF-007 contract: Server → Device model distribution
+// Version: 1.0
+
+message ModelUpdateRequest {
+  string cohort_id = 1;
+  string current_model_version = 2;
+}
+
+message ModelUpdateResponse {
+  bool update_available = 1;
+  string new_version = 2;
+  string download_url = 3;    // R2 signed URL, expires in 15min, HTTPS only
+  string checksum = 4;         // SHA-256
+  int64 size_bytes = 5;
+  string release_notes = 6;
+}
+
+message ModelUpdateAck {
+  string cohort_id = 1;
+  string new_version = 2;
+  bool apply_success = 3;
+  string failure_reason = 4;  // empty if success
+}

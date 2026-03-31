@@ -1,0 +1,15 @@
+name: Spec Coverage Check
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  spec-check:
+    name: Verify Specs Exist Before Implementation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check spec coverage
+        run: bash scripts/lint/check-spec-coverage.sh
