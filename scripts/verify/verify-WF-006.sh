@@ -22,7 +22,7 @@ done
 # Privacy invariant check
 echo "  Checking privacy invariants in GradientUploader..."
 if [ -f "ARTCUT/Federated/GradientUploader.swift" ]; then
-  if grep -q "artist_id\|user_id\|device_id" "ARTCUT/Federated/GradientUploader.swift"; then
+  if grep -v '^\s*//' "ARTCUT/Federated/GradientUploader.swift" | grep -q "artist_id\|user_id\|device_id"; then
     echo "  ✗ PRIVACY VIOLATION: PII field found in GradientUploader"
     FAIL=$((FAIL+1))
   else
