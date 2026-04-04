@@ -1,0 +1,14 @@
+[2026-04-04 12:45:13 UTC] SPEC_CREATED WF-001 human::jona :: Track Analysis spec committed at specs/WF-001-track-analysis.spec.md
+[2026-04-04 12:45:13 UTC] SPEC_CREATED WF-002 human::jona :: Multi-Take Recording spec committed at specs/WF-002-multi-take-recording.spec.md
+[2026-04-04 12:45:14 UTC] SPEC_CREATED WF-003 human::jona :: Cut Decision Engine spec committed at specs/WF-003-cut-decision-engine.spec.md
+[2026-04-04 12:45:14 UTC] SPEC_CREATED WF-004 human::jona :: Edit Assembly spec committed at specs/WF-004-edit-assembly.spec.md
+[2026-04-04 12:45:15 UTC] SPEC_CREATED WF-005 human::jona :: Render Export spec committed at specs/WF-005-render-export.spec.md
+[2026-04-04 12:45:16 UTC] SPEC_CREATED WF-006 human::jona :: Federated Sync spec committed at specs/WF-006-federated-sync.spec.md
+[2026-04-04 12:45:17 UTC] SPEC_CREATED WF-007 human::jona :: Model Update spec committed at specs/WF-007-model-update.spec.md
+[2026-04-04 12:45:17 UTC] SPEC_CREATED WF-008 human::jona :: Project Recovery spec committed at specs/WF-008-project-recovery.spec.md
+[2026-04-04 12:45:31 UTC] ADR_ACCEPTED ADR-001 human::jona :: On-device vs cloud inference — decision: on-device CoreML
+[2026-04-04 12:45:32 UTC] ADR_ACCEPTED ADR-002 human::jona :: Federated vs centralized learning — decision: federated with DP
+[2026-04-04 12:45:32 UTC] ADR_ACCEPTED ADR-003 human::jona :: Architecture — decision: SPM hybrid monolith
+[2026-04-04 12:45:33 UTC] ADR_ACCEPTED ADR-004 human::jona :: Server — decision: Rust with Actix-web
+[2026-04-04 12:45:33 UTC] ADR_ACCEPTED ADR-005 human::jona :: Database — decision: Supabase with RLS
+[2026-04-04 12:45:42 UTC] ADR_ACCEPTED PROTO-v1.0 human::jona :: All proto contracts v1.0 committed — beatmap, clip, cut, edit_graph, gradient_upload, model_update
