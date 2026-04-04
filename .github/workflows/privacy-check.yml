@@ -1,0 +1,17 @@
+name: Privacy Invariant Check
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  privacy-check:
+    name: Verify No PII in Gradient Upload Types
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check privacy invariants
+        run: bash scripts/lint/check-privacy-invariants.sh

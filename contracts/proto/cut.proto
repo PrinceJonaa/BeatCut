@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+package artcut;
+
+// WF-003 output contract: CutDecision → EditEngine
+// Version: 1.0
+
+message ConfirmedCut {
+  string cut_id = 1;
+  float timestamp = 2;
+  string take_id = 3;
+  string take_local_url = 4;
+  bool was_nudged = 5;
+  int32 nudge_frames = 6;
+  string transition_type = 7; // hard_cut|blur_push|match_cut|whip_pan|flash|cross_dissolve
+  float harmonic_score = 8;
+  float visual_score = 9;
+  float preference_score = 10;
+}
+
+message CutList {
+  string project_id = 1;
+  repeated ConfirmedCut cuts = 2;
+}

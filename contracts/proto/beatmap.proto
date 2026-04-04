@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+package artcut;
+
+// WF-001 output contract: Track Analysis → CutDecision, Capture overlay
+// Version: 1.0
+
+message Beatmap {
+  string project_id = 1;
+  float bpm = 2;
+  float confidence = 3;
+  repeated float beats = 4;
+  repeated float downbeats = 5;
+  repeated float harmonic_scores = 6;
+  string genre = 7;
+  repeated Section sections = 8;
+  bool low_confidence_flag = 9;
+}
+
+message Section {
+  float start_time = 1;
+  float end_time = 2;
+  string type = 3; // intro|verse|chorus|bridge|outro|drop|unknown
+}

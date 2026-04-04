@@ -1,0 +1,29 @@
+syntax = "proto3";
+
+package artcut;
+
+// WF-006 contract: Device → Rust aggregation server
+// Version: 1.0
+//
+// PRIVACY INVARIANT (CI-enforced):
+// This message must NEVER contain artist_id, user_id, device_id,
+// or any personally identifying field. Violations block merge permanently.
+
+message GradientUploadRequest {
+  string cohort_id = 1;        // genre hash ONLY — no user/device ID
+  string model_version = 2;
+  uint32 delta_count = 3;
+  map<string, GradientVector> gradient_deltas = 4;
+  string payload_checksum = 5;  // SHA-256 of gradient_deltas
+  // NOTE: No artist_id, user_id, device_id permitted — CI enforced
+}
+
+message GradientVector {
+  repeated float values = 1;
+}
+
+message GradientUploadResponse {
+  bool ok = 1;
+  string upload_id = 2;
+  int64 queue_position = 3;
+}
